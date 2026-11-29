@@ -1,4 +1,4 @@
-# AsistiApp 📋
+# AsistiApp 
 
 **AsistiApp** es una aplicación web diseñada para simplificar la gestión de cursos y el registro de asistencia de alumnos. Su objetivo es ofrecer a los docentes una herramienta práctica, intuitiva y centralizada para administrar sus cursos, gestionar sus estudiantes y llevar un seguimiento de las asistencias.
 
